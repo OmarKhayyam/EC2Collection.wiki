@@ -75,8 +75,9 @@ No optimization has been performed on this code yet.
 
 `addModifyTagValue(instanceid,key,value)` - Add or modify a tag value.
 
-`showInstances(instanceattr='instanceid',attrval=None)` - Display instances on the basis of a certain
-                attribute value, if no attribute is provided instanceid is assumed and if no attribute
-                value is provided NOne is assumed and the whole collection is displayed with the attribute
-                provided (or instanceid) and the value of the 'Name' Tag, no 'Name' Tag will mean that
-                nothing except the attribute shall be displayed.
+`showInstances(inslist=None,instanceattr='instanceid',attrval=None)` - Display instances in a given list 
+                on the basis of a certain attribute value, if no attribute is provided instanceid is assumed 
+                and if no attribute value is provided None is assumed and the whole collection is displayed 
+                with the attribute provided (or instanceid) and the value of the 'Name' Tag, no 'Name' Tag 
+                will mean that nothing except the attribute shall be displayed. If no list is provided, all
+                the instances in the collection are considered.
